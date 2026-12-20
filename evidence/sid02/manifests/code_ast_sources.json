@@ -1,0 +1,24 @@
+{
+  "accessed": "2026-12-20",
+  "note": "Source checkout revisions at cohort extraction time (extraction used current file contents).",
+  "repositories": {
+    "ai": {
+      "branch": "main",
+      "head": "09c2c6ca757a58c5115119d84eeda4c388621ab2",
+      "path": "C:\\Projects\\ai",
+      "status_short": ""
+    },
+    "relate": {
+      "branch": "relate-sid-01",
+      "head": "e56b973c43957e2eb5a5e8dcb136231b3cc3943b",
+      "path": "C:\\Projects\\relate",
+      "status_short": "?? RELATE-SID-02-DATA-INVENTORY.md\n?? RELATE-SID-02-INTEGRATION.md\n?? RELATE-SID-02-PROTOCOL.md\n?? RELATE-SID-02-RESULTS.md\n?? benchmarks/semantic-ids/sid02/\n?? evidence/sid02/\n?? tests/test_sid02_evidence.py"
+    },
+    "writer": {
+      "branch": "main",
+      "head": "8e8549bcdec852f8d999ca4d3914ce7d0ca79309",
+      "path": "C:\\Projects\\writer",
+      "status_short": ""
+    }
+  }
+}
