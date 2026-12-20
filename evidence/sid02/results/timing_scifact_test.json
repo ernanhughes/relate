@@ -1,0 +1,147 @@
+{
+  "catalogue_size": 5183,
+  "cohort": "scifact",
+  "notes": [
+    "Retrieval timings include query-side codebook encoding, candidate generation and top-k selection; cosine/BM25 baselines include full or top-budget scoring as labeled.",
+    "Timings exclude one-time codebook fitting, catalogue decoding and offline embedding-cache creation.",
+    "Machine and load may vary; use relative comparisons and p50/p95 rather than single-run absolute claims."
+  ],
+  "queries_measured": 300,
+  "query_embedding_stage": {
+    "mean_ms": 28.2198,
+    "n": 60,
+    "note": "shared external query embedding stage; model local MiniLM; measured separately on first 60 test queries, batch size 1",
+    "p50_ms": 28.0781,
+    "p95_ms": 41.1318,
+    "p99_ms": 46.2828
+  },
+  "retrieval_stage_given_cached_query_embedding": {
+    "BM25_10": {
+      "mean_ms": 3.4268,
+      "n": 300,
+      "p50_ms": 3.2729,
+      "p95_ms": 4.6764,
+      "p99_ms": 5.4768
+    },
+    "BM25_100": {
+      "mean_ms": 3.2221,
+      "n": 300,
+      "p50_ms": 3.1225,
+      "p95_ms": 4.2622,
+      "p99_ms": 4.8504
+    },
+    "B_cosine_10": {
+      "mean_ms": 0.3755,
+      "n": 300,
+      "p50_ms": 0.3342,
+      "p95_ms": 0.6067,
+      "p99_ms": 1.2649
+    },
+    "B_cosine_100": {
+      "mean_ms": 0.778,
+      "n": 300,
+      "p50_ms": 0.4627,
+      "p95_ms": 1.9149,
+      "p99_ms": 3.0429
+    },
+    "D_pca_10": {
+      "mean_ms": 0.1854,
+      "n": 300,
+      "p50_ms": 0.1725,
+      "p95_ms": 0.2486,
+      "p99_ms": 0.3139
+    },
+    "D_pca_100": {
+      "mean_ms": 0.1504,
+      "n": 300,
+      "p50_ms": 0.1436,
+      "p95_ms": 0.2162,
+      "p99_ms": 0.2755
+    },
+    "H_adaptive_f5": {
+      "mean_ms": 2.7992,
+      "n": 300,
+      "p50_ms": 2.8008,
+      "p95_ms": 4.7958,
+      "p99_ms": 6.2777
+    },
+    "H_hybrid_union_10": {
+      "mean_ms": 1.2071,
+      "n": 300,
+      "p50_ms": 1.0341,
+      "p95_ms": 2.0415,
+      "p99_ms": 2.7858
+    },
+    "H_prefix_d2": {
+      "mean_ms": 0.6596,
+      "n": 300,
+      "p50_ms": 0.609,
+      "p95_ms": 0.9223,
+      "p99_ms": 1.4383
+    },
+    "H_prefix_d2_rerank_cosine": {
+      "mean_ms": 0.4483,
+      "n": 300,
+      "p50_ms": 0.4145,
+      "p95_ms": 0.5863,
+      "p99_ms": 1.087
+    },
+    "H_recon_expand_f5": {
+      "mean_ms": 11.0462,
+      "n": 300,
+      "p50_ms": 10.3922,
+      "p95_ms": 16.6325,
+      "p99_ms": 19.1617
+    },
+    "HybridLexDense_10": {
+      "mean_ms": 4.5113,
+      "n": 300,
+      "p50_ms": 4.2503,
+      "p95_ms": 6.1728,
+      "p99_ms": 7.7997
+    },
+    "HybridLexDense_100": {
+      "mean_ms": 4.5929,
+      "n": 300,
+      "p50_ms": 4.3743,
+      "p95_ms": 6.3873,
+      "p99_ms": 7.5313
+    },
+    "R_adaptive_f5": {
+      "mean_ms": 1.8148,
+      "n": 300,
+      "p50_ms": 1.5172,
+      "p95_ms": 3.3713,
+      "p99_ms": 3.9496
+    },
+    "R_hybrid_union_10": {
+      "mean_ms": 1.1487,
+      "n": 300,
+      "p50_ms": 1.0313,
+      "p95_ms": 1.8886,
+      "p99_ms": 3.0432
+    },
+    "R_prefix_d2": {
+      "mean_ms": 0.5808,
+      "n": 300,
+      "p50_ms": 0.5385,
+      "p95_ms": 0.8752,
+      "p99_ms": 1.1718
+    },
+    "R_prefix_d2_rerank_cosine": {
+      "mean_ms": 0.3983,
+      "n": 300,
+      "p50_ms": 0.3818,
+      "p95_ms": 0.525,
+      "p99_ms": 0.6277
+    },
+    "R_recon_expand_f5": {
+      "mean_ms": 9.9633,
+      "n": 300,
+      "p50_ms": 9.6427,
+      "p95_ms": 13.3326,
+      "p99_ms": 16.6458
+    }
+  },
+  "split": "test"
+}

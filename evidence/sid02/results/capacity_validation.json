@@ -1,0 +1,214 @@
+{
+  "catalogue_count": 5183,
+  "cohort": "scifact",
+  "fit_count": 4516,
+  "query_count": 809,
+  "split": "validation",
+  "status": "post-hoc exploratory capacity diagnostic; not used for held-out test selection",
+  "variants": {
+    "R_16x16x16": {
+      "collision_rate": 0.6552189851437391,
+      "depths": {
+        "1": {
+          "candidate_recall_at_10": 0.5196332921302019,
+          "mean_pool_size": 329.8553770086527,
+          "ndcg_at_10_cosine_rerank_pool": 0.3939332071884908,
+          "ndcg_at_10_reconstruction": 0.10430189854036909
+        },
+        "2": {
+          "candidate_recall_at_10": 0.21897404202719403,
+          "mean_pool_size": 28.904820766378243,
+          "ndcg_at_10_cosine_rerank_pool": 0.18789709494556178,
+          "ndcg_at_10_reconstruction": 0.08222370893631975
+        },
+        "3": {
+          "candidate_recall_at_10": 0.09264524103831889,
+          "mean_pool_size": 3.3399258343634117,
+          "ndcg_at_10_cosine_rerank_pool": 0.08644419636921281,
+          "ndcg_at_10_reconstruction": 0.056031526744774095
+        }
+      },
+      "fit_seconds": 2.99446419999731,
+      "per_position": [
+        {
+          "size": 16,
+          "used": 16,
+          "utilization": 1.0
+        },
+        {
+          "size": 16,
+          "used": 16,
+          "utilization": 1.0
+        },
+        {
+          "size": 16,
+          "used": 16,
+          "utilization": 1.0
+        }
+      ],
+      "possible_addresses": 4096,
+      "sizes": [
+        16,
+        16,
+        16
+      ],
+      "unique_addresses": 1787
+    },
+    "R_16x16x16x16": {
+      "collision_rate": 0.26123866486590774,
+      "depths": {
+        "1": {
+          "candidate_recall_at_10": 0.5196332921302019,
+          "mean_pool_size": 329.8553770086527,
+          "ndcg_at_10_cosine_rerank_pool": 0.3939332071884908,
+          "ndcg_at_10_reconstruction": 0.13612430416557508
+        },
+        "2": {
+          "candidate_recall_at_10": 0.21897404202719403,
+          "mean_pool_size": 28.904820766378243,
+          "ndcg_at_10_cosine_rerank_pool": 0.18789709494556178,
+          "ndcg_at_10_reconstruction": 0.10983297181979282
+        },
+        "3": {
+          "candidate_recall_at_10": 0.09264524103831889,
+          "mean_pool_size": 3.3399258343634117,
+          "ndcg_at_10_cosine_rerank_pool": 0.08644419636921281,
+          "ndcg_at_10_reconstruction": 0.06743873208059252
+        },
+        "4": {
+          "candidate_recall_at_10": 0.036979810465595384,
+          "mean_pool_size": 0.4907292954264524,
+          "ndcg_at_10_cosine_rerank_pool": 0.035461387047258666,
+          "ndcg_at_10_reconstruction": 0.031583103512161155
+        }
+      },
+      "fit_seconds": 4.155839500002912,
+      "per_position": [
+        {
+          "size": 16,
+          "used": 16,
+          "utilization": 1.0
+        },
+        {
+          "size": 16,
+          "used": 16,
+          "utilization": 1.0
+        },
+        {
+          "size": 16,
+          "used": 16,
+          "utilization": 1.0
+        },
+        {
+          "size": 16,
+          "used": 16,
+          "utilization": 1.0
+        }
+      ],
+      "possible_addresses": 65536,
+      "sizes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "unique_addresses": 3829
+    },
+    "R_32x32x32": {
+      "collision_rate": 0.3339764615087787,
+      "depths": {
+        "1": {
+          "candidate_recall_at_10": 0.48823650597445406,
+          "mean_pool_size": 183.2805933250927,
+          "ndcg_at_10_cosine_rerank_pool": 0.37119363474155365,
+          "ndcg_at_10_reconstruction": 0.14198131643772627
+        },
+        "2": {
+          "candidate_recall_at_10": 0.1684177997527812,
+          "mean_pool_size": 10.27194066749073,
+          "ndcg_at_10_cosine_rerank_pool": 0.1466935388793905,
+          "ndcg_at_10_reconstruction": 0.0947031884135861
+        },
+        "3": {
+          "candidate_recall_at_10": 0.04841367943963741,
+          "mean_pool_size": 0.8702101359703337,
+          "ndcg_at_10_cosine_rerank_pool": 0.04710310936082571,
+          "ndcg_at_10_reconstruction": 0.04165768292892934
+        }
+      },
+      "fit_seconds": 3.0267324000014924,
+      "per_position": [
+        {
+          "size": 32,
+          "used": 32,
+          "utilization": 1.0
+        },
+        {
+          "size": 32,
+          "used": 32,
+          "utilization": 1.0
+        },
+        {
+          "size": 32,
+          "used": 32,
+          "utilization": 1.0
+        }
+      ],
+      "possible_addresses": 32768,
+      "sizes": [
+        32,
+        32,
+        32
+      ],
+      "unique_addresses": 3452
+    },
+    "R_8x8x8": {
+      "collision_rate": 0.9114412502411731,
+      "depths": {
+        "1": {
+          "candidate_recall_at_10": 0.6506592501030076,
+          "mean_pool_size": 684.557478368356,
+          "ndcg_at_10_cosine_rerank_pool": 0.46548278738399634,
+          "ndcg_at_10_reconstruction": 0.06874075881328812
+        },
+        "2": {
+          "candidate_recall_at_10": 0.33998763906056856,
+          "mean_pool_size": 104.59950556242275,
+          "ndcg_at_10_cosine_rerank_pool": 0.2858067121237894,
+          "ndcg_at_10_reconstruction": 0.06805456801079131
+        },
+        "3": {
+          "candidate_recall_at_10": 0.16944787803873093,
+          "mean_pool_size": 18.49690976514215,
+          "ndcg_at_10_cosine_rerank_pool": 0.15478495386799418,
+          "ndcg_at_10_reconstruction": 0.06501902184612095
+        }
+      },
+      "fit_seconds": 2.121279400002095,
+      "per_position": [
+        {
+          "size": 8,
+          "used": 8,
+          "utilization": 1.0
+        },
+        {
+          "size": 8,
+          "used": 8,
+          "utilization": 1.0
+        },
+        {
+          "size": 8,
+          "used": 8,
+          "utilization": 1.0
+        }
+      ],
+      "possible_addresses": 512,
+      "sizes": [
+        8,
+        8,
+        8
+      ],
+      "unique_addresses": 459
+    }
+  }
+}
