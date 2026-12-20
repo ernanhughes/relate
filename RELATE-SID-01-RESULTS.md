@@ -1,5 +1,7 @@
 # RELATE-SID-01 — Results and Final Report
 
+> **Programme status (2026-12-20): CLOSED — NEGATIVE RESULT.** Retained as a historical record; see `RELATE-SID-FINAL.md` for final disposition. Semantic IDs remain experimental and unqualified; Worker integration is rejected for the current approach.
+
 **Date:** 2026-12-20
 **Overall verdict: BLOCKED** — experimental core implementation is in place and tested, but scientific qualification and any Worker integration are blocked by unavailable real embedding/trace data and unmet gates G5–G8/G10/G12.
 

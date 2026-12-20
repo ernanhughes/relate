@@ -9,7 +9,7 @@
 - `neighborhoods/`: recovery vs neighborhood fidelity.
 - `operators/`: identity / constant-delta / linear / affine operators, `NONE_PASS`.
 - `preservation/`: scoped usability policies and verdicts.
-- `semantic-ids/`: **fixture-only** deterministic verification/demo for RELATE-SID-01; not real-embedding or qualification evidence.
+- `semantic-ids/`: **fixture-only** deterministic verification/demo for the closed RELATE-SID programme; not real-embedding or qualification evidence (see `RELATE-SID-FINAL.md`).
 - `signal-bundles/`: evidence composition and external-signal separation.
 
 Each benchmark ships a manifest (corpus release hash + space hashes + code

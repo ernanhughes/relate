@@ -1,5 +1,7 @@
 # RELATE-SID-01 — Worker / OpenCode Integration Decision
 
+> **Programme status (2026-12-20): CLOSED — NEGATIVE RESULT.** Retained as a historical record; see `RELATE-SID-FINAL.md` for final disposition. Semantic IDs remain experimental and unqualified; Worker integration is rejected for the current approach.
+
 **Decision:** no Worker runtime or plugin change at this stage. The capability is implemented and tested only in RELATE as an experimental representation/retrieval layer.
 
 ## 1. Why no integration now

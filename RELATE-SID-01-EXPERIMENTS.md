@@ -1,5 +1,7 @@
 # RELATE-SID-01 — Experiments and Evaluation
 
+> **Programme status (2026-12-20): CLOSED — NEGATIVE RESULT.** Retained as a historical record; see `RELATE-SID-FINAL.md` for final disposition. Semantic IDs remain experimental and unqualified; Worker integration is rejected for the current approach.
+
 **Status:** only deterministic fixture verification has been executed. No real-embedding or real-trace scientific experiment has been run; G5–G8 and G10 remain unmet.
 
 ## 1. Data availability

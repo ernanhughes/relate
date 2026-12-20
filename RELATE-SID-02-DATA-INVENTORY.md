@@ -1,5 +1,7 @@
 # RELATE-SID-02 — Data Inventory
 
+> **Programme status (2026-12-20): CLOSED — NEGATIVE RESULT.** Retained as a historical record; see `RELATE-SID-FINAL.md` for final disposition. Semantic IDs remain experimental and unqualified; Worker integration is rejected for the current approach.
+
 **Date:** 2026-12-20
 **Scope:** read-only inventory before real-embedding evaluation. No private source text was sent to an external service.
 

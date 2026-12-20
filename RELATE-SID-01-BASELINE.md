@@ -1,5 +1,7 @@
 # RELATE-SID-01 — Stage 0 Baseline
 
+> **Programme status (2026-12-20): CLOSED — NEGATIVE RESULT.** Retained as a historical record; see `RELATE-SID-FINAL.md` for final disposition. Semantic IDs remain experimental and unqualified; Worker integration is rejected for the current approach.
+
 **Date:** 2026-12-20
 **Status:** Stage 0 complete (G0 met). No implementation, scientific qualification, Worker integration or adoption is claimed.
 **Working tree effect:** this report only. Both canonical repositories remain otherwise unchanged.

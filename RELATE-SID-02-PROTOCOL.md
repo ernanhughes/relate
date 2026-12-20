@@ -1,5 +1,7 @@
 # RELATE-SID-02 — Prospective Experimental Protocol
 
+> **Programme status (2026-12-20): CLOSED — NEGATIVE RESULT.** Retained as a historical record; see `RELATE-SID-FINAL.md` for final disposition. Semantic IDs remain experimental and unqualified; Worker integration is rejected for the current approach.
+
 **Frozen:** 2026-12-20, before any real-embedding retrieval evaluation or codebook fitting on real data. Dataset counts and split fields were inspected to define the protocol; no real-embedding result was observed. This protocol is not revised after seeing held-out test results.
 
 ## 1. Questions

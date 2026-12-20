@@ -1,5 +1,7 @@
 # RELATE-SID-01 — Research Ledger
 
+> **Programme status (2026-12-20): CLOSED — NEGATIVE RESULT.** Retained as a historical record; see `RELATE-SID-FINAL.md` for final disposition. Semantic IDs remain experimental and unqualified; Worker integration is rejected for the current approach.
+
 **Access date:** 2026-12-20. This ledger distinguishes what a source says, what has been independently reproduced, what our own artifacts support, and what remains hypothesis or unavailable.
 
 ## 1. Sources actually accessed

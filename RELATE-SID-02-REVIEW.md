@@ -1,5 +1,7 @@
 # RELATE-SID-02 — Independent Review and Disposition
 
+> **Programme status (2026-12-20): CLOSED — NEGATIVE RESULT.** Retained as a historical record; see `RELATE-SID-FINAL.md` for final disposition. Semantic IDs remain experimental and unqualified; Worker integration is rejected for the current approach.
+
 **Review type:** separate fresh-context reviewer session (`ses_d6bc0ab0bffeNA3zMyptFMQ7tD`), read-only audit, 2026-12-20. This is an independent agent review process, not an external human or third-party audit. It did not modify files.
 **Primary recommendation:** **Close with a negative scientific result.**
 **Generative retrieval decision:** **Not justified now — do not proceed under the current protocol.**
