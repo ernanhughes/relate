@@ -1,0 +1,130 @@
+{
+  "benchmark_id": "relate-sid-01-fixture-v1",
+  "catalogues": {
+    "hierarchical": {
+      "artifact_bytes": 16481,
+      "catalogue_id": "6efc6864b630d176",
+      "entries": 80
+    },
+    "relation": {
+      "artifact_bytes": 17085,
+      "catalogue_id": "cc274f9a0ec74a69",
+      "entries": 80
+    },
+    "residual": {
+      "artifact_bytes": 16483,
+      "catalogue_id": "7acf5514c6df01c0",
+      "entries": 80
+    }
+  },
+  "codebooks": {
+    "hierarchical": {
+      "artifact_bytes": 21743,
+      "codebook_id": "sidcb_d6d5684d06fcd95d",
+      "profile": {
+        "algorithm": "hierarchical_kmeans",
+        "code_length": 3,
+        "codebook_sizes": [
+          4,
+          4,
+          4
+        ],
+        "distance_policy": "euclidean_l2",
+        "encoder_id": "relate.semantic_ids.hierarchical_kmeans",
+        "encoder_revision": "1",
+        "parameters": {
+          "max_iter": 100,
+          "tolerance": 1e-06
+        },
+        "seed": 31
+      },
+      "representation_id": "4ca93ca3580274ec"
+    },
+    "relation_residual": {
+      "artifact_bytes": 1508,
+      "codebook_id": "sidcb_aff7621f307a53cf",
+      "profile": {
+        "algorithm": "residual_quantization",
+        "code_length": 2,
+        "codebook_sizes": [
+          4,
+          4
+        ],
+        "distance_policy": "euclidean_l2",
+        "encoder_id": "relate.semantic_ids.residual_quantization",
+        "encoder_revision": "1",
+        "parameters": {
+          "max_iter": 100,
+          "tolerance": 1e-06
+        },
+        "seed": 41
+      },
+      "relation_name": "synthetic_relation",
+      "relation_projection_hash": "f0252446f9a86a5d",
+      "representation_id": "d61344ab22456ba5"
+    },
+    "residual": {
+      "artifact_bytes": 4146,
+      "codebook_id": "sidcb_68d92cf1c7c0ffeb",
+      "profile": {
+        "algorithm": "residual_quantization",
+        "code_length": 3,
+        "codebook_sizes": [
+          4,
+          4,
+          4
+        ],
+        "distance_policy": "euclidean_l2",
+        "encoder_id": "relate.semantic_ids.residual_quantization",
+        "encoder_revision": "1",
+        "parameters": {
+          "max_iter": 100,
+          "tolerance": 1e-06
+        },
+        "seed": 37
+      },
+      "representation_id": "5cbbc5a14d5cb2af"
+    }
+  },
+  "fixture_only": true,
+  "metrics_definition": {
+    "candidate_recall_at_10": "ideal relevant recall attainable from the candidate pool before reranking, capped at k=10",
+    "candidate_reduction_ratio": "1 - mean candidate pool size / (test catalogue size - 1)",
+    "ndcg_at_10": "binary relevance (same latent fixture family), ideal ranking capped at available relevant items",
+    "recall_at_k": "relevant hits in top k divided by min(k, number of relevant items)"
+  },
+  "pca": {
+    "output_dimensions": 6,
+    "transformation_id": "4840408b86a1654d"
+  },
+  "relation_coordinates_sha256": "eb9af33b37882e13f8adc2de1e846a586eafea5e513d0449eddeddfab059eb39",
+  "relation_projection": {
+    "projection_hash": "f0252446f9a86a5d",
+    "relation_name": "synthetic_relation",
+    "relation_names": [
+      "axis_a",
+      "axis_b"
+    ]
+  },
+  "seed": 20261220,
+  "source_space": {
+    "derivation": "",
+    "derived_from": "",
+    "dimensions": 12,
+    "dtype": "float32",
+    "model": "synthetic-sid-fixture-v1",
+    "normalize": true,
+    "post_processing": "",
+    "prefixes": "",
+    "revision": "1",
+    "sequence_length": 0,
+    "tokenizer": "",
+    "truncation": ""
+  },
+  "source_space_hash": "d93a62ef80dd477c",
+  "split_manifest_sha256": "d13ece0e482675d1",
+  "test_embedding_array_sha256": "434ff740d14a36f33675482842b0c042b4c2a864b71b12b18e8c28c6c1e56940",
+  "timing_measured_separately": true,
+  "train_corpus_id_sha256": "33a71ba661f99f3558d15cde5cbd2ad08ada6386e9f69d8ee1cadad8dba25802",
+  "train_embedding_array_sha256": "dbf35f5668cb56f298061c333a173ac5c41b69409bd82e326d8b118562db55f7"
+}

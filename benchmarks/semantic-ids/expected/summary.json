@@ -1,0 +1,182 @@
+{
+  "benchmark_id": "relate-sid-01-fixture-v1",
+  "catalogue_size": 80,
+  "fixture_only": true,
+  "k": 10,
+  "methods": {
+    "A": {
+      "label": "random retrieval",
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_reduction_ratio": 0.0,
+        "coverage": 1.0,
+        "empty_result_rate": 0.0,
+        "hit_at_1": 0.5,
+        "hit_at_10": 1.0,
+        "hit_at_5": 0.9875,
+        "mean_candidate_pool_size": 79.0,
+        "mrr_at_10": 0.699896,
+        "ndcg_at_10": 0.527246,
+        "queries": 80,
+        "recall_at_1": 0.5,
+        "recall_at_10": 0.52875,
+        "recall_at_5": 0.55
+      }
+    },
+    "B": {
+      "label": "native cosine retrieval",
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_reduction_ratio": 0.0,
+        "coverage": 1.0,
+        "empty_result_rate": 0.0,
+        "hit_at_1": 1.0,
+        "hit_at_10": 1.0,
+        "hit_at_5": 1.0,
+        "mean_candidate_pool_size": 79.0,
+        "mrr_at_10": 1.0,
+        "ndcg_at_10": 1.0,
+        "queries": 80,
+        "recall_at_1": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0
+      }
+    },
+    "C": {
+      "label": "existing RELATE relation retrieval",
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_reduction_ratio": 0.0,
+        "coverage": 1.0,
+        "empty_result_rate": 0.0,
+        "hit_at_1": 0.6875,
+        "hit_at_10": 1.0,
+        "hit_at_5": 0.975,
+        "mean_candidate_pool_size": 79.0,
+        "mrr_at_10": 0.812619,
+        "ndcg_at_10": 0.556427,
+        "queries": 80,
+        "recall_at_1": 0.6875,
+        "recall_at_10": 0.53875,
+        "recall_at_5": 0.55
+      }
+    },
+    "D": {
+      "label": "existing PCA compression",
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_reduction_ratio": 0.0,
+        "coverage": 1.0,
+        "empty_result_rate": 0.0,
+        "hit_at_1": 1.0,
+        "hit_at_10": 1.0,
+        "hit_at_5": 1.0,
+        "mean_candidate_pool_size": 79.0,
+        "mrr_at_10": 1.0,
+        "ndcg_at_10": 1.0,
+        "queries": 80,
+        "recall_at_1": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0
+      }
+    },
+    "E": {
+      "label": "hierarchical Semantic ID prefix retrieval",
+      "metrics": {
+        "candidate_recall_at_10": 0.8275,
+        "candidate_reduction_ratio": 0.705696,
+        "coverage": 1.0,
+        "empty_result_rate": 0.0,
+        "hit_at_1": 0.9625,
+        "hit_at_10": 1.0,
+        "hit_at_5": 1.0,
+        "mean_candidate_pool_size": 23.25,
+        "mrr_at_10": 0.979167,
+        "ndcg_at_10": 0.860468,
+        "queries": 80,
+        "recall_at_1": 0.9625,
+        "recall_at_10": 0.8275,
+        "recall_at_5": 0.905
+      }
+    },
+    "F": {
+      "label": "residual-quantized Semantic ID retrieval",
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_reduction_ratio": 0.0,
+        "coverage": 1.0,
+        "empty_result_rate": 0.0,
+        "hit_at_1": 1.0,
+        "hit_at_10": 1.0,
+        "hit_at_5": 1.0,
+        "mean_candidate_pool_size": 79.0,
+        "mrr_at_10": 1.0,
+        "ndcg_at_10": 1.0,
+        "queries": 80,
+        "recall_at_1": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_5": 1.0
+      }
+    },
+    "G": {
+      "label": "relation-conditioned Semantic ID retrieval",
+      "metrics": {
+        "candidate_recall_at_10": 1.0,
+        "candidate_reduction_ratio": 0.0,
+        "coverage": 1.0,
+        "empty_result_rate": 0.0,
+        "hit_at_1": 0.5,
+        "hit_at_10": 0.65,
+        "hit_at_5": 0.5375,
+        "mean_candidate_pool_size": 79.0,
+        "mrr_at_10": 0.52505,
+        "ndcg_at_10": 0.496216,
+        "queries": 80,
+        "recall_at_1": 0.5,
+        "recall_at_10": 0.4975,
+        "recall_at_5": 0.4925
+      }
+    },
+    "H": {
+      "label": "hierarchical Semantic ID candidates + cosine reranking",
+      "metrics": {
+        "candidate_recall_at_10": 0.8275,
+        "candidate_reduction_ratio": 0.705696,
+        "coverage": 1.0,
+        "empty_result_rate": 0.0,
+        "hit_at_1": 1.0,
+        "hit_at_10": 1.0,
+        "hit_at_5": 1.0,
+        "mean_candidate_pool_size": 23.25,
+        "mrr_at_10": 1.0,
+        "ndcg_at_10": 0.863874,
+        "queries": 80,
+        "recall_at_1": 1.0,
+        "recall_at_10": 0.8275,
+        "recall_at_5": 0.905
+      }
+    },
+    "I": {
+      "label": "hierarchical Semantic ID candidates + RELATE reranking",
+      "metrics": {
+        "candidate_recall_at_10": 0.8275,
+        "candidate_reduction_ratio": 0.705696,
+        "coverage": 1.0,
+        "empty_result_rate": 0.0,
+        "hit_at_1": 0.975,
+        "hit_at_10": 1.0,
+        "hit_at_5": 1.0,
+        "mean_candidate_pool_size": 23.25,
+        "mrr_at_10": 0.985417,
+        "ndcg_at_10": 0.861483,
+        "queries": 80,
+        "recall_at_1": 0.975,
+        "recall_at_10": 0.8275,
+        "recall_at_5": 0.905
+      }
+    }
+  },
+  "prefix_depth": 2,
+  "test_queries": 80,
+  "warning": "Synthetic fixture. Do not cite as real-embedding retrieval utility, cold-start generalization or agent compatibility evidence."
+}

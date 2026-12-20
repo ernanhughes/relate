@@ -1,0 +1,589 @@
+{
+  "catalogue_growth": {
+    "cohort": "scifact",
+    "encoder": "R",
+    "growth": [
+      {
+        "candidate_pool_fraction_d2": 0.022867737948084055,
+        "catalogue_size": 100,
+        "collision_rate": 0.19999999999999996,
+        "mean_candidate_pool_d2": 2.2867737948084055,
+        "mean_utilization": 1.0,
+        "min_utilization": 1.0,
+        "prefix_collision": {
+          "1": 0.92,
+          "2": 0.65,
+          "3": 0.19999999999999996
+        },
+        "unique_addresses": 80
+      },
+      {
+        "candidate_pool_fraction_d2": 0.020533992583436342,
+        "catalogue_size": 250,
+        "collision_rate": 0.344,
+        "mean_candidate_pool_d2": 5.133498145859085,
+        "mean_utilization": 1.0,
+        "min_utilization": 1.0,
+        "prefix_collision": {
+          "1": 0.968,
+          "2": 0.776,
+          "3": 0.344
+        },
+        "unique_addresses": 164
+      },
+      {
+        "candidate_pool_fraction_d2": 0.02007416563658838,
+        "catalogue_size": 500,
+        "collision_rate": 0.524,
+        "mean_candidate_pool_d2": 10.03708281829419,
+        "mean_utilization": 1.0,
+        "min_utilization": 1.0,
+        "prefix_collision": {
+          "1": 0.984,
+          "2": 0.878,
+          "3": 0.524
+        },
+        "unique_addresses": 238
+      },
+      {
+        "candidate_pool_fraction_d2": 0.020181705809641532,
+        "catalogue_size": 1000,
+        "collision_rate": 0.675,
+        "mean_candidate_pool_d2": 20.18170580964153,
+        "mean_utilization": 1.0,
+        "min_utilization": 1.0,
+        "prefix_collision": {
+          "1": 0.992,
+          "2": 0.9359999999999999,
+          "3": 0.675
+        },
+        "unique_addresses": 325
+      },
+      {
+        "candidate_pool_fraction_d2": 0.020212608158220024,
+        "catalogue_size": 2000,
+        "collision_rate": 0.8035,
+        "mean_candidate_pool_d2": 40.42521631644005,
+        "mean_utilization": 1.0,
+        "min_utilization": 1.0,
+        "prefix_collision": {
+          "1": 0.996,
+          "2": 0.968,
+          "3": 0.8035
+        },
+        "unique_addresses": 393
+      },
+      {
+        "candidate_pool_fraction_d2": 0.020221741458196704,
+        "catalogue_size": 4516,
+        "collision_rate": 0.8996899911426041,
+        "mean_candidate_pool_d2": 91.32138442521632,
+        "mean_utilization": 1.0,
+        "min_utilization": 1.0,
+        "prefix_collision": {
+          "1": 0.9982285208148804,
+          "2": 0.9858281665190434,
+          "3": 0.8996899911426041
+        },
+        "unique_addresses": 453
+      },
+      {
+        "candidate_pool_fraction_d2": 0.020181266749454516,
+        "catalogue_size": 5183,
+        "collision_rate": 0.9114412502411731,
+        "mean_candidate_pool_d2": 104.59950556242275,
+        "mean_utilization": 1.0,
+        "min_utilization": 1.0,
+        "prefix_collision": {
+          "1": 0.9984564923789311,
+          "2": 0.987651939031449,
+          "3": 0.9114412502411731
+        },
+        "unique_addresses": 459
+      }
+    ],
+    "sizes": [
+      8,
+      8,
+      8
+    ]
+  },
+  "operational_checks": {
+    "active_old_status": "resolved",
+    "catalogue_build_ms": 2.593,
+    "catalogue_id": "5b44e608be0a5cb1",
+    "cohort": "scifact",
+    "entries_per_namespace": 61,
+    "lookup_ms": 1.897,
+    "new_version_status": "resolved",
+    "note": "Duplicate raw code addresses across independent seeds are expected; canonical ids stay stable under versioned namespaces.",
+    "prefix_status": "resolved",
+    "retired_entry_status": "retired_entry",
+    "retired_item_preserved_canonical_id": true,
+    "unknown_representation_status": "unknown_representation",
+    "version_coexistence_namespaces": 2
+  },
+  "rebuild_and_unseen": {
+    "cohort": "scifact",
+    "rebuild_80_percent": {
+      "fit_count": 3612,
+      "fit_seconds": 0.0,
+      "stability_vs_primary": {
+        "ari_full": 0.14347566804672415,
+        "exact_address_match_rate": 0.00038587690526721975,
+        "prefix_ari": {
+          "1": 0.4982850209423286,
+          "2": 0.2490337489558208,
+          "3": 0.14347566804672415
+        },
+        "prefix_match_rate": {
+          "1": 0.02836195253714065,
+          "2": 0.0023152614316033185,
+          "3": 0.00038587690526721975
+        }
+      },
+      "stats": {
+        "collision_rate": 0.9073895427358672,
+        "mean_utilization": 1.0,
+        "min_utilization": 1.0,
+        "prefix_collision": {
+          "1": 0.9984564923789311,
+          "2": 0.987651939031449,
+          "3": 0.9073895427358672
+        },
+        "unique_addresses": 480
+      },
+      "validation_ndcg_at_10_recon_top10": 0.052255913180359014
+    },
+    "unseen_items_without_refit": {
+      "cold_collision_rate": 0.2450980392156863,
+      "cold_doc_count": 102,
+      "cold_unique_addresses": 77,
+      "deterministic_repeat": true,
+      "encode_seconds": 0.001077,
+      "full_catalogue_deterministic_repeat": true
+    }
+  },
+  "relation_projection_change": {
+    "cohort": "code_ast",
+    "full_ndcg_at_10": 0.046416339736844,
+    "full_stats": {
+      "collision_rate": 0.495,
+      "mean_utilization": 0.9166666666666666,
+      "min_utilization": 0.875,
+      "prefix_collision": {
+        "1": 0.9825,
+        "2": 0.8775,
+        "3": 0.495
+      },
+      "unique_addresses": 202
+    },
+    "projection_change": "RelationProjection fit on full train vs 80% train subset (same alpha=1.0)",
+    "scope_note": "post-test exploratory stability diagnostic on code_ast test view; not used for configuration selection",
+    "stability": {
+      "ari_full": 0.05895761963681402,
+      "exact_address_match_rate": 0.0,
+      "prefix_ari": {
+        "1": 0.3460581647996078,
+        "2": 0.1544096685317836,
+        "3": 0.05895761963681402
+      },
+      "prefix_match_rate": {
+        "1": 0.23,
+        "2": 0.04,
+        "3": 0.0
+      }
+    },
+    "subset80_ndcg_at_10": 0.04561083929138853,
+    "subset80_stats": {
+      "collision_rate": 0.47250000000000003,
+      "mean_utilization": 1.0,
+      "min_utilization": 1.0,
+      "prefix_collision": {
+        "1": 0.98,
+        "2": 0.865,
+        "3": 0.47250000000000003
+      },
+      "unique_addresses": 211
+    }
+  },
+  "relation_transfer_diagnostic": {
+    "cohort": "code_ast",
+    "scope_note": "diagnostic only; not used for config selection",
+    "splits": {
+      "test": {
+        "functions": 400,
+        "mean_ties_at_10th_neighbor_boundary": 16.39,
+        "mean_zero_distance_other_items": 3.515,
+        "per_coordinate": {
+          "cyclomatic_complexity": {
+            "correlation_pred_vs_scaled_target": 0.43206535960180936,
+            "mae_pred_scaled": 0.8257651509364731,
+            "mae_train_mean_scaled": 0.9504846153846155,
+            "pred_std": 0.6530809287087043,
+            "r2_scaled": 0.17918177467886798,
+            "target_scaled_std": 1.749612457088712
+          },
+          "distinct_call_sites": {
+            "correlation_pred_vs_scaled_target": 0.5271278377362167,
+            "mae_pred_scaled": 0.570536369086181,
+            "mae_train_mean_scaled": 0.7059134615384616,
+            "pred_std": 0.6805885918623783,
+            "r2_scaled": 0.2214582246054395,
+            "target_scaled_std": 0.8900942365839698
+          },
+          "max_control_depth": {
+            "correlation_pred_vs_scaled_target": 0.5382145818886774,
+            "mae_pred_scaled": 0.3142269503461268,
+            "mae_train_mean_scaled": 0.3680769230769232,
+            "pred_std": 0.2877115847147114,
+            "r2_scaled": 0.27775860084899207,
+            "target_scaled_std": 0.5338173259646037
+          }
+        },
+        "top10_overlap_predicted_vs_true_ast": 0.056999999999999995,
+        "unique_coordinate_triples": 206
+      },
+      "validation": {
+        "functions": 86,
+        "mean_ties_at_10th_neighbor_boundary": 6.72093023255814,
+        "mean_zero_distance_other_items": 0.6744186046511628,
+        "per_coordinate": {
+          "cyclomatic_complexity": {
+            "correlation_pred_vs_scaled_target": 0.3690220740159694,
+            "mae_pred_scaled": 0.6937060772847101,
+            "mae_train_mean_scaled": 0.8145974955277282,
+            "pred_std": 0.7124799288869631,
+            "r2_scaled": 0.13013755718723885,
+            "target_scaled_std": 1.6153468953175374
+          },
+          "distinct_call_sites": {
+            "correlation_pred_vs_scaled_target": 0.6539756947103081,
+            "mae_pred_scaled": 0.5486491487795588,
+            "mae_train_mean_scaled": 0.7804830053667261,
+            "pred_std": 0.711767007967569,
+            "r2_scaled": 0.4255888357324893,
+            "target_scaled_std": 1.1071941353865133
+          },
+          "max_control_depth": {
+            "correlation_pred_vs_scaled_target": 0.6654140331423274,
+            "mae_pred_scaled": 0.2500039463296084,
+            "mae_train_mean_scaled": 0.33519677996422187,
+            "pred_std": 0.31602910050174976,
+            "r2_scaled": 0.439610876464969,
+            "target_scaled_std": 0.44869259026917996
+          }
+        },
+        "top10_overlap_predicted_vs_true_ast": 0.2686046511627907,
+        "unique_coordinate_triples": 67
+      }
+    }
+  },
+  "seed_stability": {
+    "catalogue": 5183,
+    "cohort": "scifact",
+    "queries": 809,
+    "representations": {
+      "H": {
+        "config": {
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "sizes": [
+            6,
+            6,
+            6
+          ]
+        },
+        "ndcg_summary": {
+          "max": 0.06982094808025491,
+          "mean": 0.062206645778469294,
+          "min": 0.05210064076085635,
+          "range": 0.01772030731939856,
+          "std": 0.0066621506807967665
+        },
+        "per_seed": {
+          "0": {
+            "ari_full": 1.0,
+            "collision_rate": 0.9583252942311402,
+            "exact_address_match_rate": 1.0,
+            "fit_seconds_cached_or_new": 0.0,
+            "mean_utilization": 1.0,
+            "min_utilization": 1.0,
+            "prefix_ari": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0
+            },
+            "prefix_collision": {
+              "1": 0.9988423692841983,
+              "2": 0.99305421570519,
+              "3": 0.9583252942311402
+            },
+            "prefix_match_rate": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0
+            },
+            "unique_addresses": 216,
+            "validation_ndcg_at_10_recon_top10": 0.06325599871964618
+          },
+          "1": {
+            "ari_full": 0.22478078332610915,
+            "collision_rate": 0.9583252942311402,
+            "exact_address_match_rate": 0.006945784294809956,
+            "fit_seconds_cached_or_new": 0.0,
+            "mean_utilization": 1.0,
+            "min_utilization": 1.0,
+            "prefix_ari": {
+              "1": 0.5505232805825281,
+              "2": 0.38332180427406,
+              "3": 0.22478078332610915
+            },
+            "prefix_collision": {
+              "1": 0.9988423692841983,
+              "2": 0.99305421570519,
+              "3": 0.9583252942311402
+            },
+            "prefix_match_rate": {
+              "1": 0.2633609878448775,
+              "2": 0.03087015242137758,
+              "3": 0.006945784294809956
+            },
+            "unique_addresses": 216,
+            "validation_ndcg_at_10_recon_top10": 0.05210064076085635
+          },
+          "2": {
+            "ari_full": 0.2399386012774433,
+            "collision_rate": 0.9583252942311402,
+            "exact_address_match_rate": 0.0075245996527107855,
+            "fit_seconds_cached_or_new": 0.0,
+            "mean_utilization": 1.0,
+            "min_utilization": 1.0,
+            "prefix_ari": {
+              "1": 0.6188326204766783,
+              "2": 0.3968988678380595,
+              "3": 0.2399386012774433
+            },
+            "prefix_collision": {
+              "1": 0.9988423692841983,
+              "2": 0.99305421570519,
+              "3": 0.9583252942311402
+            },
+            "prefix_match_rate": {
+              "1": 0.2813042639398032,
+              "2": 0.03492185992668339,
+              "3": 0.0075245996527107855
+            },
+            "unique_addresses": 216,
+            "validation_ndcg_at_10_recon_top10": 0.06839000857348475
+          },
+          "3": {
+            "ari_full": 0.23855087087436053,
+            "collision_rate": 0.9583252942311402,
+            "exact_address_match_rate": 0.00038587690526721975,
+            "fit_seconds_cached_or_new": 0.0,
+            "mean_utilization": 1.0,
+            "min_utilization": 1.0,
+            "prefix_ari": {
+              "1": 0.5745654615364031,
+              "2": 0.3906780774666684,
+              "3": 0.23855087087436053
+            },
+            "prefix_collision": {
+              "1": 0.9988423692841983,
+              "2": 0.99305421570519,
+              "3": 0.9583252942311402
+            },
+            "prefix_match_rate": {
+              "1": 0.020065599073895428,
+              "2": 0.003087015242137758,
+              "3": 0.00038587690526721975
+            },
+            "unique_addresses": 216,
+            "validation_ndcg_at_10_recon_top10": 0.0574656327581043
+          },
+          "4": {
+            "ari_full": 0.23813115942170027,
+            "collision_rate": 0.9583252942311402,
+            "exact_address_match_rate": 0.0005788153579008296,
+            "fit_seconds_cached_or_new": 0.0,
+            "mean_utilization": 1.0,
+            "min_utilization": 1.0,
+            "prefix_ari": {
+              "1": 0.6577455543340228,
+              "2": 0.3997118974623506,
+              "3": 0.23813115942170027
+            },
+            "prefix_collision": {
+              "1": 0.9988423692841983,
+              "2": 0.99305421570519,
+              "3": 0.9583252942311402
+            },
+            "prefix_match_rate": {
+              "1": 0.1736446073702489,
+              "2": 0.008682230368512445,
+              "3": 0.0005788153579008296
+            },
+            "unique_addresses": 216,
+            "validation_ndcg_at_10_recon_top10": 0.06982094808025491
+          }
+        }
+      },
+      "R": {
+        "config": {
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "sizes": [
+            8,
+            8,
+            8
+          ]
+        },
+        "ndcg_summary": {
+          "max": 0.07467943402356286,
+          "mean": 0.05423475917185059,
+          "min": 0.04108547780288084,
+          "range": 0.03359395622068202,
+          "std": 0.012538220788003901
+        },
+        "per_seed": {
+          "0": {
+            "ari_full": 1.0,
+            "collision_rate": 0.9114412502411731,
+            "exact_address_match_rate": 1.0,
+            "fit_seconds_cached_or_new": 0.0,
+            "mean_utilization": 1.0,
+            "min_utilization": 1.0,
+            "prefix_ari": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0
+            },
+            "prefix_collision": {
+              "1": 0.9984564923789311,
+              "2": 0.987651939031449,
+              "3": 0.9114412502411731
+            },
+            "prefix_match_rate": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0
+            },
+            "unique_addresses": 459,
+            "validation_ndcg_at_10_recon_top10": 0.07467943402356286
+          },
+          "1": {
+            "ari_full": 0.16754960798201718,
+            "collision_rate": 0.9133706347675091,
+            "exact_address_match_rate": 0.003087015242137758,
+            "fit_seconds_cached_or_new": 0.0,
+            "mean_utilization": 1.0,
+            "min_utilization": 1.0,
+            "prefix_ari": {
+              "1": 0.5213655421108224,
+              "2": 0.2996825416035418,
+              "3": 0.16754960798201718
+            },
+            "prefix_collision": {
+              "1": 0.9984564923789311,
+              "2": 0.9878448774840826,
+              "3": 0.9133706347675091
+            },
+            "prefix_match_rate": {
+              "1": 0.29808990931892726,
+              "2": 0.037815936716187534,
+              "3": 0.003087015242137758
+            },
+            "unique_addresses": 449,
+            "validation_ndcg_at_10_recon_top10": 0.041323392554288
+          },
+          "2": {
+            "ari_full": 0.1863495305103508,
+            "collision_rate": 0.9137565116727764,
+            "exact_address_match_rate": 0.0038587690526721975,
+            "fit_seconds_cached_or_new": 0.0,
+            "mean_utilization": 1.0,
+            "min_utilization": 1.0,
+            "prefix_ari": {
+              "1": 0.6227331183405869,
+              "2": 0.366659793203601,
+              "3": 0.1863495305103508
+            },
+            "prefix_collision": {
+              "1": 0.9984564923789311,
+              "2": 0.987651939031449,
+              "3": 0.9137565116727764
+            },
+            "prefix_match_rate": {
+              "1": 0.08778699594829249,
+              "2": 0.021416168242330696,
+              "3": 0.0038587690526721975
+            },
+            "unique_addresses": 447,
+            "validation_ndcg_at_10_recon_top10": 0.05452544487598718
+          },
+          "3": {
+            "ari_full": 0.15500402576576114,
+            "collision_rate": 0.9073895427358672,
+            "exact_address_match_rate": 0.00038587690526721975,
+            "fit_seconds_cached_or_new": 0.0,
+            "mean_utilization": 1.0,
+            "min_utilization": 1.0,
+            "prefix_ari": {
+              "1": 0.4977337127316307,
+              "2": 0.2941030772412419,
+              "3": 0.15500402576576114
+            },
+            "prefix_collision": {
+              "1": 0.9984564923789311,
+              "2": 0.987651939031449,
+              "3": 0.9073895427358672
+            },
+            "prefix_match_rate": {
+              "1": 0.08662936523249083,
+              "2": 0.014084507042253521,
+              "3": 0.00038587690526721975
+            },
+            "unique_addresses": 480,
+            "validation_ndcg_at_10_recon_top10": 0.04108547780288084
+          },
+          "4": {
+            "ari_full": 0.1681597261862874,
+            "collision_rate": 0.9127918194096083,
+            "exact_address_match_rate": 0.004630522863206637,
+            "fit_seconds_cached_or_new": 0.0,
+            "mean_utilization": 1.0,
+            "min_utilization": 1.0,
+            "prefix_ari": {
+              "1": 0.5470920724732955,
+              "2": 0.2922043581223879,
+              "3": 0.1681597261862874
+            },
+            "prefix_collision": {
+              "1": 0.9984564923789311,
+              "2": 0.987651939031449,
+              "3": 0.9127918194096083
+            },
+            "prefix_match_rate": {
+              "1": 0.31699787767702103,
+              "2": 0.019872660621261817,
+              "3": 0.004630522863206637
+            },
+            "unique_addresses": 452,
+            "validation_ndcg_at_10_recon_top10": 0.059560046602534084
+          }
+        }
+      }
+    }
+  }
+}

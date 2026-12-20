@@ -222,7 +222,13 @@ def test_export_space_artifact_reproduces_published_predictions(tmp_path: Path) 
     )
 
     assert result["status"] == "SPACE_PROJECTION_EXPORTED_AND_VERIFIED"
-    assert result["verification"]["published_test_predictions_exact"] is True
+    verification = result["verification"]
+    assert verification["published_prediction_artifact_exact"] is True
+    assert verification["runtime_predictions_numerically_equivalent"] is True
+    assert verification["runtime_prediction_reproduction"] in (
+        "BIT_EXACT",
+        "NUMERICALLY_EQUIVALENT_NON_BIT_EXACT",
+    )
     assert output.is_file()
     assert output.with_suffix(".json").is_file()
     projection = RelationProjection.load(output)

@@ -1,0 +1,11 @@
+{
+  "accessed": "2026-12-20",
+  "dataset": "BeIR/scifact",
+  "download_url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+  "gated": false,
+  "license": "cc-by-sa-4.0",
+  "license_source": "Hugging Face dataset metadata cardData.license/tags",
+  "private": false,
+  "source": "https://huggingface.co/api/datasets/BeIR/scifact",
+  "zip_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165"
+}

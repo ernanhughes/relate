@@ -1,0 +1,1957 @@
+{
+  "benchmark_id": "relate-sid-01-fixture-v1",
+  "dimensions": 12,
+  "families": 12,
+  "fixture_only": true,
+  "no_tuning": "codebooks fit on train only; validation not used for selection; test opened once by this deterministic runner",
+  "per_family": 40,
+  "relation_coordinates": "first two embedding coordinates (external synthetic relation target)",
+  "seed": 20261220,
+  "splits": {
+    "test": [
+      {
+        "family": 10,
+        "item_id": "fixture-0400"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0401"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0402"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0403"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0404"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0405"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0406"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0407"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0408"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0409"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0410"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0411"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0412"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0413"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0414"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0415"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0416"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0417"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0418"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0419"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0420"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0421"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0422"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0423"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0424"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0425"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0426"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0427"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0428"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0429"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0430"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0431"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0432"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0433"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0434"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0435"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0436"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0437"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0438"
+      },
+      {
+        "family": 10,
+        "item_id": "fixture-0439"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0440"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0441"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0442"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0443"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0444"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0445"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0446"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0447"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0448"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0449"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0450"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0451"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0452"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0453"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0454"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0455"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0456"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0457"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0458"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0459"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0460"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0461"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0462"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0463"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0464"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0465"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0466"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0467"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0468"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0469"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0470"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0471"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0472"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0473"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0474"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0475"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0476"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0477"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0478"
+      },
+      {
+        "family": 11,
+        "item_id": "fixture-0479"
+      }
+    ],
+    "train": [
+      {
+        "family": 0,
+        "item_id": "fixture-0000"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0001"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0002"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0003"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0004"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0005"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0006"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0007"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0008"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0009"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0010"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0011"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0012"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0013"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0014"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0015"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0016"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0017"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0018"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0019"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0020"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0021"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0022"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0023"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0024"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0025"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0026"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0027"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0028"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0029"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0030"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0031"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0032"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0033"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0034"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0035"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0036"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0037"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0038"
+      },
+      {
+        "family": 0,
+        "item_id": "fixture-0039"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0040"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0041"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0042"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0043"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0044"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0045"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0046"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0047"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0048"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0049"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0050"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0051"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0052"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0053"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0054"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0055"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0056"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0057"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0058"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0059"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0060"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0061"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0062"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0063"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0064"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0065"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0066"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0067"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0068"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0069"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0070"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0071"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0072"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0073"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0074"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0075"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0076"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0077"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0078"
+      },
+      {
+        "family": 1,
+        "item_id": "fixture-0079"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0080"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0081"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0082"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0083"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0084"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0085"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0086"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0087"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0088"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0089"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0090"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0091"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0092"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0093"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0094"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0095"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0096"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0097"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0098"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0099"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0100"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0101"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0102"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0103"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0104"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0105"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0106"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0107"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0108"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0109"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0110"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0111"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0112"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0113"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0114"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0115"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0116"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0117"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0118"
+      },
+      {
+        "family": 2,
+        "item_id": "fixture-0119"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0120"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0121"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0122"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0123"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0124"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0125"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0126"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0127"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0128"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0129"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0130"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0131"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0132"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0133"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0134"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0135"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0136"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0137"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0138"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0139"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0140"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0141"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0142"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0143"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0144"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0145"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0146"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0147"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0148"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0149"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0150"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0151"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0152"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0153"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0154"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0155"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0156"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0157"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0158"
+      },
+      {
+        "family": 3,
+        "item_id": "fixture-0159"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0160"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0161"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0162"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0163"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0164"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0165"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0166"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0167"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0168"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0169"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0170"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0171"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0172"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0173"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0174"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0175"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0176"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0177"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0178"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0179"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0180"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0181"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0182"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0183"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0184"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0185"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0186"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0187"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0188"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0189"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0190"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0191"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0192"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0193"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0194"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0195"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0196"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0197"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0198"
+      },
+      {
+        "family": 4,
+        "item_id": "fixture-0199"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0200"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0201"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0202"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0203"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0204"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0205"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0206"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0207"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0208"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0209"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0210"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0211"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0212"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0213"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0214"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0215"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0216"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0217"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0218"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0219"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0220"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0221"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0222"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0223"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0224"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0225"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0226"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0227"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0228"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0229"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0230"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0231"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0232"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0233"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0234"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0235"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0236"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0237"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0238"
+      },
+      {
+        "family": 5,
+        "item_id": "fixture-0239"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0240"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0241"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0242"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0243"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0244"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0245"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0246"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0247"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0248"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0249"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0250"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0251"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0252"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0253"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0254"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0255"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0256"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0257"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0258"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0259"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0260"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0261"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0262"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0263"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0264"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0265"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0266"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0267"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0268"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0269"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0270"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0271"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0272"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0273"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0274"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0275"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0276"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0277"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0278"
+      },
+      {
+        "family": 6,
+        "item_id": "fixture-0279"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0280"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0281"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0282"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0283"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0284"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0285"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0286"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0287"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0288"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0289"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0290"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0291"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0292"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0293"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0294"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0295"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0296"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0297"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0298"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0299"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0300"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0301"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0302"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0303"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0304"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0305"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0306"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0307"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0308"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0309"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0310"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0311"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0312"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0313"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0314"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0315"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0316"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0317"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0318"
+      },
+      {
+        "family": 7,
+        "item_id": "fixture-0319"
+      }
+    ],
+    "validation": [
+      {
+        "family": 8,
+        "item_id": "fixture-0320"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0321"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0322"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0323"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0324"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0325"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0326"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0327"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0328"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0329"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0330"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0331"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0332"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0333"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0334"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0335"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0336"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0337"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0338"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0339"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0340"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0341"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0342"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0343"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0344"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0345"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0346"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0347"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0348"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0349"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0350"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0351"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0352"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0353"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0354"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0355"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0356"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0357"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0358"
+      },
+      {
+        "family": 8,
+        "item_id": "fixture-0359"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0360"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0361"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0362"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0363"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0364"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0365"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0366"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0367"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0368"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0369"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0370"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0371"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0372"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0373"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0374"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0375"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0376"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0377"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0378"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0379"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0380"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0381"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0382"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0383"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0384"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0385"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0386"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0387"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0388"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0389"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0390"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0391"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0392"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0393"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0394"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0395"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0396"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0397"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0398"
+      },
+      {
+        "family": 9,
+        "item_id": "fixture-0399"
+      }
+    ]
+  },
+  "test_families": [
+    10,
+    11
+  ],
+  "train_families": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "validation_families": [
+    8,
+    9
+  ],
+  "warning": "Synthetic fixture for correctness and demonstration only; not a model-quality or application-generalization result."
+}

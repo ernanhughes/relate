@@ -255,3 +255,38 @@ and what evidence authorizes it (`EvaluationCard`, `CalibrationRecord`,
 bridge is denied; a bridge without a preservation profile is not usable for
 anything. See `src/relate/observatory.py`, `corpus/README.md`,
 `benchmarks/README.md`, and `evidence/README.md`.
+
+## Closed research programme: relation-aware semantic addressing (RELATE-SID)
+
+**Status: CLOSED — NEGATIVE RESULT.** The experimental `relate.semantic_ids`
+implementation is retained for reproducibility and further separately
+authorized research, but it is **not qualified for retrieval**, relation-
+conditioned addressing or cold-start retrieval. It is **not integrated into
+Worker**, and production adoption is not authorized. Generative retrieval was
+**not tested** because independent review found it unjustified under the
+frozen protocol. SID-02 did not disprove Netflix's recommendation research; it
+showed that converting our existing embeddings to discrete semantic addresses
+did not produce competitive retrieval under the tested conditions.
+
+The implementation still provides deterministic hierarchical k-means and
+residual-quantization codebooks, representation-bound semantic addresses,
+relation-projected codebooks, a versioned semantic catalogue with explicit
+resolution outcomes, and separate reconstructed-vector/direct-discrete
+preservation profiles. Canonical item IDs and semantic addresses remain
+distinct; raw addresses are version-specific derived metadata, not durable
+identifiers. Worker `opencode-relate` is unchanged.
+
+Start with:
+
+- [`RELATE-SID-FINAL.md`](RELATE-SID-FINAL.md) — programme closure, final disposition, findings and research backlog;
+- [`RELATE-SID-02-RESULTS.md`](RELATE-SID-02-RESULTS.md) — real-data evaluation, corrected results and limitations;
+- [`RELATE-SID-02-REVIEW.md`](RELATE-SID-02-REVIEW.md) — independent review and dispositions;
+- [`RELATE-SID-02-PROTOCOL.md`](RELATE-SID-02-PROTOCOL.md) — frozen prospective protocol;
+- [`RELATE-SID-02-DATA-INVENTORY.md`](RELATE-SID-02-DATA-INVENTORY.md) — cohorts, embeddings and provenance;
+- [`RELATE-SID-02-INTEGRATION.md`](RELATE-SID-02-INTEGRATION.md) — Worker non-integration decision;
+- [`RELATE-SID-01-BASELINE.md`](RELATE-SID-01-BASELINE.md), [`RELATE-SID-01-DESIGN.md`](RELATE-SID-01-DESIGN.md), [`RELATE-SID-01-RESEARCH.md`](RELATE-SID-01-RESEARCH.md) — historical design/research record.
+
+Independent review recommended closing with a negative scientific result and
+not proceeding to generative retrieval. Existing continuous RELATE
+projections, bridges, retrieval strategies, corpus/evidence infrastructure and
+Worker contracts are unchanged.
