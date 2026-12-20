@@ -255,3 +255,27 @@ and what evidence authorizes it (`EvaluationCard`, `CalibrationRecord`,
 bridge is denied; a bridge without a preservation profile is not usable for
 anything. See `src/relate/observatory.py`, `corpus/README.md`,
 `benchmarks/README.md`, and `evidence/README.md`.
+
+## Experimental: relation-aware semantic addressing (RELATE-SID-01)
+
+The `relate.semantic_ids` package adds experimental discrete semantic
+representations: deterministic hierarchical k-means and residual-quantization
+codebooks, representation-bound semantic addresses, relation-projected
+codebooks, a versioned semantic catalogue with explicit resolution outcomes,
+and separate reconstructed-vector/direct-discrete preservation profiles.
+Canonical item IDs and semantic addresses remain distinct; a raw code sequence
+is never a self-identifying key. Worker `opencode-relate` is unchanged and no
+production integration is recommended.
+
+Start with:
+
+- [`RELATE-SID-01-BASELINE.md`](RELATE-SID-01-BASELINE.md) — repository/data/test baseline;
+- [`RELATE-SID-01-RESEARCH.md`](RELATE-SID-01-RESEARCH.md) — source claims and research ledger;
+- [`RELATE-SID-01-DESIGN.md`](RELATE-SID-01-DESIGN.md) — contracts, encoders, catalogue and evaluation design;
+- [`RELATE-SID-01-EXPERIMENTS.md`](RELATE-SID-01-EXPERIMENTS.md) — fixture-only verification and real-data prerequisites;
+- [`RELATE-SID-01-INTEGRATION.md`](RELATE-SID-01-INTEGRATION.md) — why Worker is unchanged and the future artifact boundary;
+- [`RELATE-SID-01-RESULTS.md`](RELATE-SID-01-RESULTS.md) — gate status, verdicts and remaining obligations.
+
+Real-data scientific qualification is currently blocked by the absence of
+frozen/approved embedding caches and independently adjudicated traces in this
+checkout.

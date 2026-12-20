@@ -37,8 +37,8 @@ from relate.evaluation.cross_space import (
     compare_native_spaces,
 )
 from relate.evaluation.hard_negatives import HardNegativeObservation
-from relate.evaluation.neighborhoods import SpaceComparisonReport
 from relate.evaluation.neighborhoods import (
+    SpaceComparisonReport,
     hubness_counts,
     local_density,
     make_hubness,
@@ -51,13 +51,18 @@ from relate.evaluation.preservation import (
     build_preservation_profile,
     results_from_space_comparison,
 )
-from relate.model import RelateError, RelationProjection
+from relate.model import RelateError
 from relate.relations.base import Relation, fit_relation
 from relate.retrieval.calibration import CalibrationRecord
 from relate.retrieval.signals import (
     ExternalSignals,
     SignalBundle,
     build_signal_bundle,
+)
+from relate.semantic_ids import (
+    DiscretePreservationProfile,
+    SemanticRepresentationIdentity,
+    build_discrete_preservation_profile,
 )
 from relate.spaces.identity import SpaceIdentity
 from relate.spaces.registry import SpaceRegistry
@@ -110,6 +115,8 @@ class Observatory:
     evaluations: list = field(default_factory=list)
     calibrations: list = field(default_factory=list)
     derived: dict = field(default_factory=dict)
+    semantic_representations: dict = field(default_factory=dict)
+    semantic_lineage: dict = field(default_factory=dict)
 
     # -- spaces ---------------------------------------------------------
     def register_space(self, space: SpaceIdentity | None = None, **kwargs) -> SpaceIdentity:
@@ -271,12 +278,81 @@ class Observatory:
         current: str = space_hash
         while current and current not in seen:
             seen.add(current)
-            record = self.derived.get(current)
+            record = self.semantic_lineage.get(current) or self.derived.get(current)
             if record is None:
                 break
             chain.append(record)
             current = record.parent_hash
         return tuple(chain)
+
+    # -- discrete semantic representations (experimental, no vector overload) --
+    def register_semantic_representation(
+        self, identity: SemanticRepresentationIdentity
+    ) -> SemanticRepresentationIdentity:
+        """Register a discrete representation and its derivation lineage.
+
+        The parent source space must already be registered. Registration only
+        establishes identity and ancestry; it grants no usability verdict.
+        """
+        if not isinstance(identity, SemanticRepresentationIdentity):
+            raise RelateError("registration needs a SemanticRepresentationIdentity")
+        self.spaces.require(identity.source_space_hash)
+        existing = self.semantic_representations.get(identity.representation_id)
+        if existing is not None:
+            if existing != identity:
+                raise RelateError("semantic representation identity collision")
+            return existing
+        self.semantic_representations[identity.representation_id] = identity
+        self.semantic_lineage[identity.representation_id] = DerivationRecord(
+            space_hash=identity.representation_id,
+            parent_hash=identity.source_space_hash,
+            transformation_id=identity.codebook_id,
+            kind="semantic_encoding",
+            reference_hash=identity.relation_projection_hash,
+        )
+        return identity
+
+    def semantic_representation(
+        self, representation_id: str
+    ) -> SemanticRepresentationIdentity | None:
+        return self.semantic_representations.get(representation_id)
+
+    def evaluate_semantic_encoding(
+        self,
+        identity: SemanticRepresentationIdentity,
+        *,
+        evaluation_kind: str,
+        results,
+        policies,
+        reference_space_hash: str | None = None,
+        metadata: dict | None = None,
+    ) -> DiscretePreservationProfile:
+        """Judge discrete measurements through the existing policy types.
+
+        ``evaluation_kind`` (``reconstructed_vector`` or ``direct_discrete``) is
+        explicit so a decoded-vector result can never become a direct-code
+        verdict implicitly. Both the representation and reference space must be
+        registered; no other verdict is reused or propagated.
+        """
+        registered = self.semantic_representations.get(identity.representation_id)
+        if registered is None:
+            raise RelateError("semantic representation must be registered before evaluation")
+        if registered != identity:
+            raise RelateError("semantic representation identity does not match registration")
+        reference = reference_space_hash or identity.source_space_hash
+        self.spaces.require(reference)
+        return build_discrete_preservation_profile(
+            representation_id=identity.representation_id,
+            source_space_hash=identity.source_space_hash,
+            reference_space_hash=reference,
+            evaluation_kind=evaluation_kind,
+            encoder_id=identity.profile.encoder_id,
+            results=results,
+            policies=policies,
+            codebook_id=identity.codebook_id,
+            corpus_fingerprint=identity.training_corpus_fingerprint,
+            metadata=metadata,
+        )
 
     def evaluate_bridge(
         self,
